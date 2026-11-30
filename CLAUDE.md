@@ -190,6 +190,9 @@ privé, et une CI aurait besoin d'une clé vers ce dépôt.
 
 - `tools/install-hooks.sh` — **une fois par clone** ; branche `core.hooksPath` sur `tools/hooks/`.
   Le hook a besoin de `slides-editor/` installé (`npm ci`) et de pandoc ; sans eux, il refuse.
+- Le hook refuse un deck que le commit **abîmerait** (`check-decks --staged` de slides-editor :
+  ids de blocs en double, notes JSON invalides…) ; seule la corruption ajoutée par le commit
+  refuse, les remarques d'hygiène s'affichent sans bloquer (accord d'Olivier, 30.11.2026).
 - Le hook refuse aussi un deck ou un `.md` qui a **en plus des modifications non indexées** : le
   fichier généré viendrait de la copie de travail, pas de ce qui est committé.
 - Commit plus lent quand un deck est indexé : environ 5 s par deck.

@@ -34,6 +34,10 @@ if [ -n "$decks" ]; then
         echo "  git clone git@github.com:sdr-classroom/slides-editor.git && (cd slides-editor && npm ci)" >&2
         exit 1
     fi
+    # Refuser un deck que le commit abîmerait (ids de blocs en double, notes JSON invalides…) :
+    # seule la corruption ajoutée par ce commit refuse, comparée au deck tel qu'il est à HEAD ;
+    # les remarques d'hygiène s'affichent sans bloquer. Voir slides-editor/tools/check-decks.ts.
+    (cd slides-editor && npx tsx tools/check-decks.ts --staged) >&2
     names=$(for f in $decks; do basename "$(dirname "$f")"; done)
     echo "pre-commit : PDF de $(echo $names | tr ' ' ',')" >&2
     # shellcheck disable=SC2086
