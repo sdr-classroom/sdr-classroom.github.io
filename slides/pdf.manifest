@@ -1,14 +1,14 @@
 # format: 3-compact-copy
-f17042d68baa827db1c33d6878de4225bbd62550cf12ecebe3c593393c8ced9d  slides/0-1-pannes/index.html
-af1f8bc6d3a0fb37fc5c743c542f7f3ea421f53657f3234aacf42d491be4afed  slides/0-intro/index.html
+e03221b47812a92c007b0661259f69e508450123c8de7a8f8439c9e3a0e66b5c  slides/0-1-pannes/index.html
+fc2131ddda6344e16a1350d5b16ff80420666f86cb788ae7ab898069bd9eb9d3  slides/0-intro/index.html
 47bee5ad61dbcd5791a630c15de7d226d790bcb97544a4dd35ebce4b6fc30c64  slides/1-go/index.html
-09a74efee2bc97c73d86760a458002b1912338c56000ca219be5cb27f3c30c3e  slides/2-1-horloges/index.html
-0c48a9d3c88ab0dfe30d8112c0ea6cdaab76b78efbcf516ca9b3b35f98fbbe48  slides/2-2-mutex-lamport/index.html
-11ea6f2e764f5e7eea57011c3940094bd651e84a1383ea31e8f95db8c2121ab1  slides/3-1-jetons-multiples-mutex/index.html
-d17388f789b608cca82fb52cf9714596ad7ed450c663ad89454abf7ef65d6839  slides/3-2-mutex-jeton-unique/index.html
+e273e62e0fc0441fc997fef2aaf5bfb85a29040f716a97e0fe9f2b5efd5b0bb0  slides/2-1-horloges/index.html
+715a2ac3597b561de149eee813891286628762d06338af8185f651602ee0e862  slides/2-2-mutex-lamport/index.html
+537ec85842d1f0a2ec0e67aabc8b9105f1f1ca73543c9980952380b0c3c38c63  slides/3-1-jetons-multiples-mutex/index.html
+f0d09000a44dfd708b8d61fcb2435ab5a8088262c7368a4d88fd84cdff2625be  slides/3-2-mutex-jeton-unique/index.html
 87ae157d654008cf0aac8f9b7bc56a89b049f54aa02beb5d0003a338a3a8f33b  slides/4-0-diffusion-elections-naif/index.html
-bf7aafc0f66c69372cc81d037dab52434467ce470d9e5221bdf23e4e3f6c7824  slides/4-1-diffusion-elections-cr/index.html
-63caf2f46633b4fa733d3287b6df218c7f21f70408700a445fb9b264c75db223  slides/4-2-diffusion-elections-cr-pannes/index.html
+17d4fd4ba034e009294534840fa86cde4451cf1f1675f2ce6f96fab9a0fb475e  slides/4-1-diffusion-elections-cr/index.html
+38b767d800d7d7c19c862d1474c44ad6200429a713c8c9ca721a31eea7c71d43  slides/4-2-diffusion-elections-cr-pannes/index.html
 53cc24dca3810e8bc1acfc525fca6b188bea750f73cc9d8d21c27fa056751ee3  slides/5-1-sondes-echos/index.html
 51cc0e475baadb80af7229e9eb17808d15896013499ea4d92fedde7d948c5022  slides/5-2-synchronisation/index.html
 423960415f5aece877bcbc02fed598325c2c7754a2410b760493ed296a266395  slides/6-battements/index.html
